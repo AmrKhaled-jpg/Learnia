@@ -1,0 +1,172 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    background-color: white;
+}
+.nav-item{
+    color:cornflowerblue;
+    font-weight: bolder;
+    font-size: 28px;
+    transition: 0.1s all ease-in;
+}
+.nav-item:hover{
+    font-size: 33px;
+    color:thistle;
+}
+nav .login-nav{
+    border: green 1px solid;
+    margin-right: 50px;
+    padding: 10px;
+    border-radius: 30px;
+    font-size: 22px;
+    transition: 0.2s all;
+    width: 200px;
+}
+nav .login-nav:hover{
+    font-size: 22px;
+    color:chocolate;
+}
+nav .login-nav:active{
+    color: azure;
+}
+#home{
+    width: 100%;
+    height: 100vh;
+    background: radial-gradient(circle,rgb(196, 185, 185),#302b2b 70%);
+}
+#home h2{
+    color: whitesmoke;
+    text-align: center;
+    padding: 40px;
+}
+#home h3{
+    color: white;
+    text-transform: capitalize;
+    padding: 40px;
+    transition: all 1s;
+    display: inline-block;
+    width: 700px;
+    line-height: 1.8;
+    font-size: 30px;
+    font-weight: bolder;
+    word-spacing: 10px;
+}
+#home h3 span{
+    color: rgb(42, 173, 42);
+    display: block;
+}
+#home img{
+    margin-left: 200px;
+    margin-bottom: 100px;
+    width: 24%;
+    border-radius: 15%;
+    box-shadow: 0 45px 39px 5px black;    
+    transition: 0.5s all;
+    cursor: pointer;
+}
+#home img:hover{
+    transform: scale(1.1);
+}
+#tracks{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    height: 100vh;
+}
+#tracks h2{
+    color: whitesmoke;
+    text-align: center;
+    padding: 40px;
+}
+.skills{
+    display: flex;
+    justify-content: center;
+    gap: 198px;
+    align-items: center;
+    height: 67vh;
+    flex-wrap: wrap;
+}
+.card{
+    width: 280px;
+    background-image: linear-gradient(to bottom right,pink,blueviolet);
+    height: 300px;
+    padding: 20px;
+    border-radius: 7px;
+}
+.card img{
+    width: 75%;
+    display: block;
+    margin-left: 15%;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s all;
+}
+.card img:hover{
+    transform: scale(1.06);
+    box-shadow: 0 0 5px 3px;
+}
+.card a{
+    color: black;
+}
+.card h3{
+    text-align: center;
+}
+.card p{
+    margin-top: 20px;
+    color: rgb(212, 203, 203);
+    font-weight: 600;
+}
+#community h2{
+    text-align: center;
+    padding: 40px;
+}
+#community{
+    background-color: gainsboro;
+}
+#community h3{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: red;
+    font-size: 40px;
+    letter-spacing: 5px;
+}
+#dashboard h2{
+    text-align: center;
+}
+#about{
+    height: 100vh;
+    background-color: #eee;
+}
+#about h2{
+    text-align: center;
+    font-size: 45px;
+    padding: 20px;
+}
+#about div{
+    display: flex;
+    justify-content: end;
+    margin-right: 50px;
+    position: relative;
+    top: 50px;
+    transition: 0.3s all;
+}
+article{
+    width: 675px;
+    font-size: 18px;
+    line-height: 1.9;
+}
+#about article{
+    position: relative;
+    bottom: 300px;
+    margin: 50px;
+}
